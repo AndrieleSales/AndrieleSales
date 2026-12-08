@@ -54,7 +54,7 @@ Projects developed throughout my degree and independent learning.
 
 BSc (Hons) Computing & IT
 
-Expected Graduation: 2027
+Expected Graduation: December 2027
 
 ---
 
