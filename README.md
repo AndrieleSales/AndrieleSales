@@ -72,4 +72,4 @@ LinkedIn:
 https://www.linkedin.com/in/andrieleluana/
 
 Email:
-andriele.sales@ou.ac.uk
+sales.andriele@outlook.com
